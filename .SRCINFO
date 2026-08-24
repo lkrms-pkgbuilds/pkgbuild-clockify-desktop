@@ -1,6 +1,6 @@
 pkgbase = clockify-desktop
 	pkgdesc = Truly free time tracker for teams, Desktop App
-	pkgver = 2.6.4
+	pkgver = 2.7.2
 	pkgrel = 1
 	url = https://clockify.me
 	arch = x86_64
@@ -14,7 +14,7 @@ pkgbase = clockify-desktop
 	depends = at-spi2-core
 	depends = util-linux-libs
 	depends = libsecret
-	source = clockify-desktop-2.6.4.deb::https://clockify.me/downloads/Clockify_Setup_x64.deb
-	sha512sums = 4497f6117ef21a5ca58603318724d5085d2651cf303d79b6cde339df121a9d75765bba7ab3811a1c99e4405d4cfa39a9046d39bbccaa3a925e8bb3868850e4c0
+	source = clockify-desktop-2.7.2.deb::https://clockify.me/downloads/Clockify_Setup_x64.deb
+	sha512sums = c0497f50d3867ae9e641505db111b02a867bc897b9117ebf50c966bf27aad891f60e830471b68143dde85612ebfe0804f0f4dc39d88395777601be4d4e66ae4e
 
 pkgname = clockify-desktop
