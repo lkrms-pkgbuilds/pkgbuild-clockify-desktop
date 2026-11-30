@@ -32,6 +32,9 @@ package() {
     # Remove forgotten temporary build dir
     rm -rf "${pkgdir}/opt/Clockify/resources/app.asar.unpacked/node_modules/active-win/build-tmp-napi-v6"
 
+    # Fix broken icon matching
+    sed -Ei 's/^StartupWMClass=.*/StartupWMClass=clockify/' "${pkgdir}/usr/share/applications/clockify.desktop"
+
     # Generate link in PATH
     install -dm755 "${pkgdir}/usr/bin"
     ln -sr "${pkgdir}/opt/Clockify/clockify" "${pkgdir}/usr/bin/clockify"
